@@ -10,3 +10,7 @@ favorite character: Atom
 
 favorite serial: Rick and Morty
 описание: б*я, ну тут даже описать тяжело
+
+favorite cartoon: Подозрительная сова
+Описание: обкуренная шишками сова-детектив
+
